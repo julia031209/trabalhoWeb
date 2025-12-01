@@ -1,0 +1,118 @@
+/* =============================
+   FUNDO E ESTILO GLOBAL
+   ============================= */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+    background-image: url('../img/imagemfigma.jpg'); /* mesmo fundo do login */
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: center;
+    color: #fff;
+}
+
+/* =============================
+   HEADER – estilo igual ao login
+   ============================= */
+header.container-admin {
+    width: 100%;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background: rgba(0, 0, 0, 0.35); /* transparente e suave */
+    backdrop-filter: blur(6px);
+    box-sizing: border-box;
+}
+
+header .logo {
+    font-size: 1.5rem;
+    font-weight: 300;
+    line-height: 1.2;
+    letter-spacing: 2px;
+    color: #fff;
+    text-transform: uppercase;
+}
+
+header nav a {
+    color: #ffffff;
+    text-decoration: none;
+    margin-left: 22px;
+    font-size: 1rem;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+header nav a:hover {
+    color: #ffd6ff;
+    text-shadow: 0 0 8px #ffb7ff;
+}
+
+header .login-button {
+    background: #d278fc;
+    padding: 8px 18px;
+    border-radius: 8px;
+    font-weight: bold;
+    color: #fff;
+    transition: 0.3s;
+}
+
+header .login-button:hover {
+    background: #b05cd4;
+    transform: scale(1.03);
+}
+
+/* =============================
+   TÍTULOS DA PÁGINA
+   ============================= */
+main h2 {
+    font-size: 2rem;
+    text-align: center;
+    margin-top: 40px;
+    margin-bottom: 10px;
+    color: #ffffff;
+    text-shadow: 0 0 8px rgba(255, 183, 255, 0.7);
+}
+
+main p {
+    text-align: center;
+    font-size: 1.1rem;
+    margin-bottom: 30px;
+    color: #ffeefe;
+}
+
+/* =============================
+   ÁREA DOS PRODUTOS (não alterei aparência dos cards)
+   SOMENTE deixei alinhado com o layout
+   ============================= */
+.produtos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 30px;
+    width: 90%;
+    max-width: 1300px;
+    margin: 0 auto 50px auto;
+}
+
+/* NÃO modifiquei os cards conforme você pediu */
+.secao-produto {
+    border: 2px solid #9c27b0;
+    border-radius: 8px;
+    padding: 15px;
+    text-align: center;
+    background-color: #e9e7e9;
+}
+
+.secao-produto img {
+    max-width: 100%;
+    border-radius: 4px;
+    margin-bottom: 10px;
+}
+
+.informacoes {
+    color: #000;
+    font-weight: bold;
+}

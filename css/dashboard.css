@@ -1,0 +1,143 @@
+/* =============================
+   FUNDO DO DASHBOARD
+============================= */
+body.pagina-dashboard {
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+
+    background-image: url('../img/imagemfigma.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: center;
+
+    color: #fff;
+}
+
+/* =============================
+   HEADER (IGUAL AO LOGIN)
+============================= */
+.container-admin {
+    width: 100%;
+    padding: 20px 40px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background: rgba(0, 0, 0, 0.35);
+    backdrop-filter: blur(6px);
+    box-sizing: border-box;
+}
+
+.container-admin .logo {
+    font-size: 1.5rem;
+    font-weight: 300;
+    line-height: 1.2;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #fff;
+}
+
+.container-admin nav a {
+    color: #ffffff;
+    text-decoration: none;
+    margin-left: 22px;
+    font-size: 1rem;
+    font-weight: 500;
+    transition: .3s;
+}
+
+.container-admin nav a:hover {
+    color: #ffd6ff;
+    text-shadow: 0 0 8px #ffb7ff;
+}
+
+.topo-direita {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.botao-sair {
+    background: #d278fc;
+    padding: 8px 18px;
+    border-radius: 8px;
+    color: #fff;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.botao-sair:hover {
+    background: #b05cd4;
+    transform: scale(1.03);
+}
+
+/* =============================
+   CARDS
+============================= */
+.cards-container {
+    margin: 60px auto;
+    max-width: 1200px;
+
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.card {
+    width: 280px;
+    padding: 25px;
+    border-radius: 12px;
+
+    text-decoration: none;
+    color: #fff;
+    text-align: center;
+    font-weight: 500;
+
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    backdrop-filter: blur(6px);
+    box-shadow: 0 0 12px rgba(0,0,0,.4);
+    transition: .25s;
+}
+
+/* Cores */
+.card-categorias { background: rgba(160, 87, 219, 0.65); }
+.card-produtos   { background: rgba(132, 61, 202, 0.65); }
+.card-usuarios   { background: rgba(97, 35, 165, 0.65); }
+
+.card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 18px rgba(0,0,0,.6);
+}
+
+.card h2 {
+    margin-bottom: 10px;
+    font-size: 1.5rem;
+}
+
+.card p {
+    font-size: 0.95rem;
+}
+
+/* =============================
+   MOBILE
+============================= */
+@media (max-width: 768px) {
+    .container-admin {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .cards-container {
+        gap: 15px;
+    }
+
+    .card {
+        width: 90%;
+    }
+}

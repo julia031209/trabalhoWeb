@@ -1,0 +1,189 @@
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+    background-image: url('../img/imagemfigma.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: center;
+    color: #fff;
+}
+
+
+header {
+    width: 100%;
+    padding: 20px 40px;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    backdrop-filter: blur(5px);
+    background: rgba(0, 0, 0, 0.5);
+}
+
+header .logo {
+    font-size: 1.5rem;
+    line-height: 1.2;
+    letter-spacing: 2px;
+    font-weight: 300;
+}
+
+header nav a {
+    color: #fff;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 1rem;
+    transition: 0.3s;
+    font-weight: 500;
+}
+
+header nav a:hover {
+    color: #ffdeff;
+    text-shadow: 0 0 8px #ffb7ff;
+}
+
+header .login-button {
+    background: #d278fc;
+    padding: 8px 18px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+header .login-button:hover {
+    background: #b05cd4;
+}
+
+.container-topo {
+    width: 75%;
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.topo-direita {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 15px;
+    background-color: rgba(210, 120, 252, 0.8);
+    border-radius: 10px;
+}
+
+.botao-sair {
+    background-color: #ffb7ff;
+    color: #333;
+    padding: 8px 15px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+.botao-sair:hover {
+    background-color: #d987d9;
+    transform: scale(1.05);
+}
+
+.conteudo {
+    margin-top: 20px;
+    text-align: center;
+}
+
+.link-adm {
+    color: #ffe6ff;
+    text-decoration: none;
+    background: rgba(210, 120, 252, 0.7);
+    padding: 10px 20px;
+    border-radius: 10px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.link-adm:hover {
+    background: rgba(210, 120, 252, 1);
+}
+
+.container-admin-banner {
+    text-align: center;
+    padding: 40px 20px;
+    margin-top: 40px;
+    background-color: rgba(0, 0, 0, 0.5);
+    width: 60%;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 10px;
+}
+
+.container-admin-banner h1 {
+    font-size: 2.2rem;
+    margin: 0;
+}
+
+.container-form {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+.form-wrapper {
+    width: 380px;
+    background: rgba(0, 0, 0, 0.55);
+    padding: 25px 30px;
+    border-radius: 12px;
+    box-shadow: 0 0 12px rgba(0, 0, 0, 0.4);
+}
+
+.form-wrapper label {
+    font-size: 1rem;
+    margin-bottom: 5px;
+    display: block;
+}
+
+.form-wrapper input[type="email"],
+.form-wrapper input[type="password"] {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 18px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    background: rgba(255, 255, 255, 0.85);
+    color: #333;
+    font-size: 15px;
+}
+
+.botao-cadastrar {
+    width: 100%;
+    background: #d278fc;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    color: #fff;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.botao-cadastrar:hover {
+    background: #b15cd4;
+}
+.mensagem-erro {
+    background: #ffe5e5;
+    color: #b30000;
+    border: 1px solid #b30000;
+    padding: 10px 15px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+.mensagem-erro.oculto {
+    opacity: 0;
+    transition: opacity 0.5s ease;
+}
