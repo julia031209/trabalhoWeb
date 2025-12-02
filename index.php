@@ -20,7 +20,7 @@
     </div>
         <nav>
             <a href="index.php">Início</a>
-            <a href="listar.php">Produtos</a>
+            <a href="produtos/listar.php">Produtos</a>
             <a href="dashboard.php" class="login-button">Fazer login</a>
         </nav>
 

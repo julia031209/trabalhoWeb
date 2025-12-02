@@ -180,7 +180,6 @@ body.pagina-dashboard {
   border-right: none;
 }
 
-/* Linhas com fundo branco translúcido */
 .tabela-listagem tbody tr {
   background-color: rgba(255, 255, 255, 0.9);
   color: #3d2063;
@@ -191,14 +190,12 @@ body.pagina-dashboard {
   border-bottom: none;
 }
 
-/* Células da tabela */
 .tabela-listagem td {
   padding: 8px 16px;
 }
 
-/* Links "Editar" */
 .botao-editar {
-  color: #7952b3; /* roxo meio forte */
+  color: #7952b3; 
   text-decoration: none;
   font-weight: 600;
   transition: color 0.3s;
@@ -231,7 +228,6 @@ body.pagina-dashboard {
   text-decoration: underline;
 }
 
-/* Título principal */
 .titulo-lista {
   max-width: 600px;
   margin: 40px auto 10px auto;
@@ -239,7 +235,6 @@ body.pagina-dashboard {
   font-size: 1.6rem;
 }
 
-/* Rodapé da tabela com botões alinhados */
 .acoes-rodape {
   padding: 12px 16px;
   background-color: rgba(181, 147, 224, 1);
@@ -251,7 +246,6 @@ body.pagina-dashboard {
   gap: 12px;
 }
 
-/* Ajustes nos botões cadastrar e baixar relatório */
 .acoes-rodape .botao-cadastrar {
   padding: 8px 14px;
   font-size: 0.9rem;
@@ -269,9 +263,8 @@ body.pagina-dashboard {
   background-color: #5a3a9a;
 }
 
-/* Para o formulário do baixar relatório (input submit) dentro do rodapé */
 .acoes-rodape form input[type="submit"] {
-  all: unset; /* remover estilo default */
+  all: unset; 
   padding: 8px 14px;
   font-size: 0.9rem;
   background-color: #3d2063;
@@ -287,11 +280,10 @@ body.pagina-dashboard {
   background-color: #5a3a9a;
 }
 
-/* Botão excluir dentro da tabela lilás */
 .botao-excluir {
     padding: 6px 14px;
     border-radius: 8px;
-    background-color: #5a3a9a; /* roxo escuro amado */
+    background-color: #5a3a9a; 
     color: #fff;
     border: none;
     font-size: 0.9rem;

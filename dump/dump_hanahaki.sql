@@ -29,19 +29,22 @@ INSERT INTO `categorias` VALUES (1,'Arranjos'),(3,'Flores soltas');
 /*!40000 ALTER TABLE `categorias` ENABLE KEYS */;
 UNLOCK TABLES;
 
-DROP TABLE IF EXISTS tbproduto;
-/*!40101 SET @saved_cs_client     = @@character_set_client*/;
-/*!50503 SET character_set_client = utf8mb4*/;
-CREATE TABLE tbproduto (
-  id_produto int NOT NULL AUTO_INCREMENT,
-  nome_produto varchar(50) NOT NULL,
-  descricao text,
-  valor_produto float NOT NULL,
-  id_categoria int,
-  PRIMARY KEY (id_produto),
-  CONSTRAINT fk_categoria FOREIGN KEY (id_categoria) REFERENCES categorias(id_categoria)
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
-/*!40101 SET character_set_client = @saved_cs_client*/;
+DROP TABLE IF EXISTS `tbproduto`;
+/*!40101 SET @saved_cs_client     = @@character_set_client */;
+/*!50503 SET character_set_client = utf8mb4 */;
+CREATE TABLE `tbproduto` (
+  `id_produto` int NOT NULL AUTO_INCREMENT,
+  `nome_produto` varchar(50) NOT NULL,
+  `descricao_produto` text,
+  `valor_produto` float NOT NULL,
+  `categoria_id` int DEFAULT NULL,
+  `imagem` varchar(255) DEFAULT NULL,
+  `tipo` varchar(50) DEFAULT NULL,
+  PRIMARY KEY (`id_produto`),
+  KEY `fk_categoria` (`categoria_id`),
+  CONSTRAINT `fk_categoria` FOREIGN KEY (`categoria_id`) REFERENCES `categorias` (`id_categoria`)
+) ENGINE=InnoDB AUTO_INCREMENT=2 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+/*!40101 SET character_set_client = @saved_cs_client */;
 
 
 LOCK TABLES tbproduto WRITE;

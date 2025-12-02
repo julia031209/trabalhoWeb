@@ -8,7 +8,6 @@
         if ($_SERVER["REQUEST_METHOD"] === "POST") {
             $usuario = new Usuario(
                 $_POST['id'] ?: null,
-                $_POST['nome'],
                 $_POST['perfil'],
                 $_POST['email'],
                 $_POST['senha'],
@@ -37,12 +36,11 @@
         }
 
         $id     = isset($_POST['id']) && $_POST['id'] !== '' ? (int)$_POST['id'] : null;
-        $nome   = trim($_POST['nome']   ?? '');
         $perfil = trim($_POST['perfil'] ?? 'User');
         $email  = trim($_POST['email']  ?? '');
         $senha  = $_POST['senha'] ?? '';
 
-        if ($nome === '' || $email === '' || (!$id && $senha === '')) {
+        if ($email === '' || (!$id && $senha === '')) {
             header('Location: form.php' . ($id ? '?id=' . $id . '&erro=campos' : '?erro=campos'));
             exit;
         }
@@ -64,13 +62,13 @@
                 $senhaParaObjeto = $senha;
             }
 
-            $usuario = new Usuario($id, $nome, $perfil, $email, $senhaParaObjeto);
+            $usuario = new Usuario($id, $perfil, $email, $senhaParaObjeto);
             $repo->atualizar($usuario);
             header('Location: listar.php?ok=1');
             exit;
         } else {
 
-            $usuario = new Usuario(null, $nome, $perfil, $email, $senha);
+            $usuario = new Usuario(null, $perfil, $email, $senha);
             $repo->salvar($usuario);
             header('Location: listar.php?novo=1');
             exit;

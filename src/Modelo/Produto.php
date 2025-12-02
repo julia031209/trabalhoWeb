@@ -6,19 +6,11 @@ class Produto
     private string $nome;
     private string $descricao;
     private float $preco;
-
-    // Novos atributos necessários para a listagem
     private ?string $tipo;
     private ?int $categoria_id;
 
-    public function __construct(
-        ?int $id,
-        string $nome,
-        string $descricao,
-        float $preco,
-        ?string $tipo = null,
-        ?int $categoria_id = null
-    ) {
+    public function __construct(?int $id, string $nome, string $descricao, float $preco, ?string $tipo = null, ?int $categoria_id = null)
+    {
         $this->id = $id;
         $this->nome = $nome;
         $this->descricao = $descricao;
@@ -47,22 +39,31 @@ class Produto
         return $this->preco;
     }
 
-    // Novo: preço formatado (para exibir na tabela)
     public function getPrecoFormatado(): string
     {
         return "R$ " . number_format($this->preco, 2, ',', '.');
     }
 
-    // Novo: tipo do produto
     public function getTipo(): ?string
     {
         return $this->tipo;
     }
 
-    // Novo: categoria
     public function getCategoria_id(): ?int
     {
         return $this->categoria_id;
+    }
+
+    private ?string $imagem = null;
+
+    public function setImagem(?string $imagem): void
+    {
+        $this->imagem = $imagem;
+    }
+
+    public function getImagem(): ?string
+    {
+        return $this->imagem;
     }
 }
 ?>

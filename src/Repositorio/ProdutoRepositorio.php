@@ -53,7 +53,7 @@ class ProdutoRepositorio
         $stmt = $this->pdo->prepare($sql);
         $stmt->bindValue(1, $produto->getNome());
         $stmt->bindValue(2, $produto->getDescricao());
-        $stmt->bindValue(3, $produto->getValor());
+        $stmt->bindValue(3, $produto->getPreco());
         $stmt->execute();
     }
 
