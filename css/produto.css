@@ -1,0 +1,243 @@
+/* =============================
+   FUNDO PADRÃO (IGUAL AO DASHBOARD)
+============================= */
+body.pagina-produtos {
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+
+    background-image: url('../img/imagemfigma.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: center;
+
+    color: #fff;
+}
+
+/* =============================
+   HEADER (RESPONSIVO + BORRADO)
+============================= */
+.container-admin {
+    width: 100%;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background: rgba(0, 0, 0, 0.35);
+    backdrop-filter: blur(6px);
+    box-sizing: border-box;
+}
+
+.container-admin .logo-admin {
+    height: 55px;
+}
+
+.container-admin nav a {
+    color: #ffffff;
+    text-decoration: none;
+    margin-left: 22px;
+    font-size: 1rem;
+    font-weight: 500;
+    transition: .3s;
+}
+
+.container-admin nav a:hover {
+    color: #ffd6ff;
+    text-shadow: 0 0 8px #ffb7ff;
+}
+
+.topo-direita {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.botao-sair {
+    background: #d278fc;
+    padding: 8px 18px;
+    border-radius: 8px;
+    color: #fff;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.botao-sair:hover {
+    background: #b05cd4;
+    transform: scale(1.03);
+}
+
+/* =============================
+   TÍTULO
+============================= */
+h2 {
+    text-align: center;
+    margin-top: 40px;
+    font-size: 2rem;
+    color: #fff;
+}
+
+/* =============================
+   CONTAINER DA TABELA
+============================= */
+.container-table {
+    max-width: 900px;
+    margin: 40px auto;
+}
+
+/* Caixa lilás arredondada */
+.tabela-lilas {
+    width: 100%;
+    background-color: rgba(181, 147, 224, 0.8);
+    padding: 0;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 0 12px rgba(97, 35, 165, 0.5);
+}
+
+/* Tabela estilizada */
+.container-table table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.95rem;
+    font-weight: 500;
+}
+
+/* Cabeçalho roxo */
+.container-table table thead tr th {
+    background-color: rgba(181, 147, 224, 1);
+    padding: 12px;
+    color: #3d2063;
+    font-weight: 600;
+    user-select: none;
+}
+
+.container-table table tbody tr {
+    background-color: rgba(255, 255, 255, 0.9);
+    color: #3d2063;
+    border-bottom: 1px solid rgba(61, 32, 99, 0.2);
+}
+
+.container-table table tbody tr td {
+    padding: 10px 15px;
+}
+
+/* =============================
+   BOTÕES EDITAR / EXCLUIR
+============================= */
+
+.botao-editar {
+    color: #6c3fb8;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.botao-editar:hover {
+    color: #a67bdb;
+    text-decoration: underline;
+}
+
+.botao-excluir {
+    padding: 5px 13px;
+    border-radius: 10px;
+    color: #fff;
+    background-color: #6c3fb8;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.botao-excluir:hover {
+    background-color: #8f5fdd;
+}
+
+/* =============================
+   AÇÕES (Cadastrar / PDF)
+============================= */
+.acoes-rodape {
+    background-color: rgba(181, 147, 224, 1);
+    padding: 12px;
+    display: flex;
+    gap: 10px;
+}
+
+.acoes-rodape .botao-cadastrar {
+    padding: 8px 14px;
+    font-size: 0.9rem;
+    background-color: #3d2063;
+    border-radius: 8px;
+    color: #fff;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.acoes-rodape .botao-cadastrar:hover {
+    background-color: #5a3a9a;
+}
+
+/* PDF botão */
+.acoes-rodape form input[type="submit"] {
+    all: unset;
+    padding: 8px 14px;
+    background-color: #3d2063;
+    color: #fff;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.acoes-rodape form input[type="submit"]:hover {
+    background-color: #5a3a9a;
+}
+
+/* =============================
+   PAGINAÇÃO
+============================= */
+.paginacao {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.paginacao a {
+    color: #fff;
+    background-color: rgba(181, 147, 224, 0.8);
+    padding: 8px 12px;
+    border-radius: 8px;
+    margin: 0 3px;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.paginacao strong {
+    color: #3d2063;
+    background-color: #ffffff;
+    padding: 8px 12px;
+    border-radius: 8px;
+}
+
+.paginacao a:hover {
+    background-color: rgba(160, 87, 219, 1);
+}
+
+/* =============================
+   RESPONSIVO
+============================= */
+@media (max-width: 768px) {
+    .container-admin {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .container-table {
+        width: 95%;
+    }
+
+    table {
+        font-size: 0.85rem;
+    }
+}

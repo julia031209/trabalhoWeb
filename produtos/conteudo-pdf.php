@@ -9,7 +9,7 @@ $rodapeDataHora = date('d/m/Y H:i');
 $produtoRepositorio = new ProdutoRepositorio($pdo);
 $produtos = $produtoRepositorio->buscarTodos();
 
-$imagePath = '../img/logo-granato-pdf.jpg';
+$imagePath = '';
 $imageData = base64_encode(file_get_contents($imagePath));
 $imageSrc = 'data:image/jpeg;base64,' . $imageData;
 

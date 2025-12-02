@@ -46,10 +46,12 @@ $actionForm = $modoEdicao ? 'salvar.php' : 'salvar.php';
 <head>
     <meta charset="UTF-8">
     <title><?= htmlspecialchars($tituloPagina) ?> - Granato</title>
-    <link rel="stylesheet" href="../css/reset.css">
-    <link rel="stylesheet" href="../css/index.css">
-    <link rel="stylesheet" href="../css/admin.css">
-    <link rel="stylesheet" href="../css/form.css">
+        <link rel="stylesheet" href="../css/reset.css">
+        <link rel="stylesheet" href="../css/index.css">
+        <link rel="stylesheet" href="../css/dashboard.css">
+        <link rel="stylesheet" href="../css/admin.css">
+        <link rel="stylesheet" href="../css/form.css">
+
 </head>
 
 <body>
@@ -66,10 +68,6 @@ $actionForm = $modoEdicao ? 'salvar.php' : 'salvar.php';
             <a href="../produtos/listar.php">Produtos</a>
             <a href="../usuarios/listar.php">Usuários</a>
         </nav>
-        <div class="container-admin-banner">
-            <a href="dashboard.php">
-                <img src="../img/logo-granato-horizontal.png" alt="Granato" class="logo-admin">
-            </a>
         </div>
 
 

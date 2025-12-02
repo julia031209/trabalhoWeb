@@ -68,7 +68,7 @@ function buscarNomeCategoria($id, $categorias)
   <meta name="viewport" content="width=device-width,initial-scale=1.0">
   <meta http-equiv="X-UA-Compatible" content="ie=edge">
   <link rel="stylesheet" href="../css/reset.css">
-  <link rel="stylesheet" href="../css/admin.css">
+  <link rel="stylesheet" href="../css/produto.css">
   <link rel="icon" href="../img/icone-granato.png" type="image/x-icon">
 
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;900&display=swap"
@@ -76,7 +76,7 @@ function buscarNomeCategoria($id, $categorias)
   <title>Granato - Produtos</title>
 </head>
 
-<body>
+<body class="pagina-produtos">
   <header class="container-admin">
     <div class="topo-direita">
       <span>Bem-vindo, <?php echo htmlspecialchars($usuarioLogado); ?></span>
@@ -89,13 +89,7 @@ function buscarNomeCategoria($id, $categorias)
       <a href="../produtos/listar.php">Produtos</a>
       <a href="../usuarios/listar.php">Usuários</a>
     </nav>
-    <div class="container-admin-banner">
-      <a href="dashboard.php">
-        <img src="../img/logo-granato-horizontal.png" alt="Granato" class="logo-admin">
-      </a>
-    </div>
-
-
+    
   </header>
   <main>
     <h2>Lista de Produtos</h2>

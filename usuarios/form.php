@@ -34,7 +34,6 @@ if ($id) {
     }
 }
 
-$valorNome = $modoEdicao ? $usuario->getNome() : '';
 $valorPerfil = $modoEdicao ? $usuario->getPerfil() : '';
 $valorEmail = $modoEdicao ? $usuario->getEmail() : '';
 $valorSenha = $modoEdicao ? $usuario->getSenha() : '';
@@ -83,12 +82,7 @@ $actionForm = $modoEdicao ? 'salvar.php' : 'salvar.php';
                     <?php if ($modoEdicao): ?>
                         <input type="hidden" name="id" value="<?= (int)$usuario->getId() ?>">
                     <?php endif; ?>
-
-                    <div>
-                        <label for="nome">Nome</label>
-                        <input id="nome" name="nome" type="text" value="<?= htmlspecialchars($valorNome) ?>">
-                    </div>
-
+                    
                     <div>
                         <label for="perfil">Perfil</label>
                         <select id="perfil" name="perfil">

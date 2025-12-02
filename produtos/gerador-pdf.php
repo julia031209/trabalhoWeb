@@ -1,6 +1,6 @@
 <?php
 
-require "../vendor/autoload.php";
+require "../produto/autoload.php";
 
 use Dompdf\Dompdf;
 $dompdf = new Dompdf();

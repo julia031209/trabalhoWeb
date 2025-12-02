@@ -15,13 +15,10 @@ class CategoriaRepositorio
     private function formarObjeto($dados)
     {
         return new Categoria(
-            $dados['id'],
-            $dados['categoria'],
+            $dados['id_categoria'],
+            $dados['categoria']
         );
     }
-
-
-       
 
     public function buscarTodos()
     {
@@ -39,7 +36,7 @@ class CategoriaRepositorio
     public function deletar(int $id)
     {
 
-        $sqlDel = "DELETE FROM categorias WHERE id = ?";
+        $sqlDel = "DELETE FROM categorias WHERE id_categoria = ?";
         $stmtDel = $this->pdo->prepare($sqlDel);
         $stmtDel->bindValue(1, $id, PDO::PARAM_INT);
         $stmtDel->execute();
@@ -56,7 +53,7 @@ class CategoriaRepositorio
 
     public function buscar(int $id)
     {
-        $sql = "SELECT * FROM categorias WHERE id = ?";
+        $sql = "SELECT * FROM categorias WHERE id_categoria = ?";
         $statement = $this->pdo->prepare($sql);
         $statement->bindValue(1, $id);
         $statement->execute();
@@ -68,10 +65,10 @@ class CategoriaRepositorio
 
     public function atualizar(Categoria $categoria)
     {
-        $sql = "UPDATE categorias SET categoria = :categoria WHERE id = :id";
+        $sql = "UPDATE categorias SET categoria = :categoria WHERE id_categoria = :id";
         $stmt = $this->pdo->prepare($sql);
         $stmt->bindValue(':categoria', $categoria->getCategoria(), PDO::PARAM_STR);
-        $stmt->bindValue(':id', $categoria->getId(), PDO::PARAM_INT);
+        $stmt->bindValue(':id_categoria', $categoria->getId(), PDO::PARAM_INT);
 
         $stmt->execute();
     }

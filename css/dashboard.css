@@ -141,3 +141,163 @@ body.pagina-dashboard {
         width: 90%;
     }
 }
+
+/* Fundo lilás com bordas arredondadas da tabela (baseado na imagem) */
+.tabela-lilas {
+  max-width: 600px;
+  margin: 40px auto 0 auto;
+  background-color: rgba(181, 147, 224, 0.8); /* lilás translúcido */
+  border-radius: 15px;
+  padding: 0; /* O padding será na tabela */
+  box-sizing: border-box;
+  overflow: hidden;
+  box-shadow: 0 0 12px rgba(97, 35, 165, 0.5);
+}
+
+/* Estilo geral da tabela */
+.tabela-listagem {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  border-radius: 15px;
+  overflow: hidden;
+  font-weight: 500;
+  font-size: 0.95rem;
+}
+
+/* Cabeçalho lilás */
+.tabela-listagem thead tr th {
+  background-color: rgba(181, 147, 224, 1);
+  color: #3d2063; /* roxo escuro */
+  padding: 8px 16px;
+  text-align: left;
+  font-weight: 600;
+  border-right: 1px solid rgba(61, 32, 99, 0.3);
+  user-select: none;
+}
+
+.tabela-listagem thead tr th:last-child {
+  border-right: none;
+}
+
+/* Linhas com fundo branco translúcido */
+.tabela-listagem tbody tr {
+  background-color: rgba(255, 255, 255, 0.9);
+  color: #3d2063;
+  border-bottom: 1px solid rgba(61, 32, 99, 0.2);
+}
+
+.tabela-listagem tbody tr:last-child {
+  border-bottom: none;
+}
+
+/* Células da tabela */
+.tabela-listagem td {
+  padding: 8px 16px;
+}
+
+/* Links "Editar" */
+.botao-editar {
+  color: #7952b3; /* roxo meio forte */
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s;
+}
+
+.botao-editar:hover {
+  color: #a67bdb;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.botao-excluir {
+  padding: 3px 10px;
+  border-radius: 10px;
+  color: #ffffff;
+  text-decoration: none;
+  margin: 0 5px;
+  transition: 0.7s;
+  border: none;
+  font-size: 18px;
+}
+
+.botao-excluir:hover {
+  cursor: pointer;
+  filter: saturate(150%);
+}
+
+.botao-excluir:hover {
+  color: #a67bdb;
+  text-decoration: underline;
+}
+
+/* Título principal */
+.titulo-lista {
+  max-width: 600px;
+  margin: 40px auto 10px auto;
+  color: #fff;
+  font-size: 1.6rem;
+}
+
+/* Rodapé da tabela com botões alinhados */
+.acoes-rodape {
+  padding: 12px 16px;
+  background-color: rgba(181, 147, 224, 1);
+  text-align: left;
+  border-top: 1px solid rgba(61, 32, 99, 0.3);
+  border-radius: 0 0 15px 15px;
+  display: flex;
+  justify-content: flex-start;
+  gap: 12px;
+}
+
+/* Ajustes nos botões cadastrar e baixar relatório */
+.acoes-rodape .botao-cadastrar {
+  padding: 8px 14px;
+  font-size: 0.9rem;
+  background-color: #3d2063;
+  border-radius: 8px;
+  color: #fff;
+  font-weight: 600;
+  border: none;
+  transition: background-color 0.3s;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.acoes-rodape .botao-cadastrar:hover {
+  background-color: #5a3a9a;
+}
+
+/* Para o formulário do baixar relatório (input submit) dentro do rodapé */
+.acoes-rodape form input[type="submit"] {
+  all: unset; /* remover estilo default */
+  padding: 8px 14px;
+  font-size: 0.9rem;
+  background-color: #3d2063;
+  border-radius: 8px;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  text-align: center;
+  transition: background-color 0.3s;
+}
+
+.acoes-rodape form input[type="submit"]:hover {
+  background-color: #5a3a9a;
+}
+
+/* Botão excluir dentro da tabela lilás */
+.botao-excluir {
+    padding: 6px 14px;
+    border-radius: 8px;
+    background-color: #5a3a9a; /* roxo escuro amado */
+    color: #fff;
+    border: none;
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s ease;
+    -webkit-appearance: none;
+    appearance: none;
+}

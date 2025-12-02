@@ -23,7 +23,6 @@ function pode(string $perm): bool
     <title>Dashboard - Hanahaki</title>
 
     <link rel="stylesheet" href="css/reset.css">
-    <link rel="stylesheet" href="css/header.css"> 
     <link rel="stylesheet" href="css/dashboard.css?v=2"> 
 </head>
 
